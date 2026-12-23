@@ -1,0 +1,13 @@
+C:\Users\hopin\Downloads\дипломна\DiploMna.Core\bin\Debug\net8.0\DiploMna.Core.deps.json
+C:\Users\hopin\Downloads\дипломна\DiploMna.Core\bin\Debug\net8.0\DiploMna.Core.dll
+C:\Users\hopin\Downloads\дипломна\DiploMna.Core\bin\Debug\net8.0\DiploMna.Core.pdb
+C:\Users\hopin\Downloads\дипломна\DiploMna.Core\obj\Debug\net8.0\DiploMna.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hopin\Downloads\дипломна\DiploMna.Core\obj\Debug\net8.0\DiploMna.Core.AssemblyInfoInputs.cache
+C:\Users\hopin\Downloads\дипломна\DiploMna.Core\obj\Debug\net8.0\DiploMna.Core.AssemblyInfo.cs
+C:\Users\hopin\Downloads\дипломна\DiploMna.Core\obj\Debug\net8.0\DiploMna.Core.csproj.CoreCompileInputs.cache
+C:\Users\hopin\Downloads\дипломна\DiploMna.Core\obj\Debug\net8.0\DiploMna.Core.sourcelink.json
+C:\Users\hopin\Downloads\дипломна\DiploMna.Core\obj\Debug\net8.0\DiploMna.Core.dll
+C:\Users\hopin\Downloads\дипломна\DiploMna.Core\obj\Debug\net8.0\refint\DiploMna.Core.dll
+C:\Users\hopin\Downloads\дипломна\DiploMna.Core\obj\Debug\net8.0\DiploMna.Core.pdb
+C:\Users\hopin\Downloads\дипломна\DiploMna.Core\obj\Debug\net8.0\ref\DiploMna.Core.dll
+C:\Users\hopin\Downloads\дипломна\DiploMna.Core\obj\Debug\net8.0\DiploMna.C270BA26.Up2Date
